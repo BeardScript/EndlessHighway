@@ -1,0 +1,83 @@
+{
+  "title": "EndlessHighway",
+  "scenes": [
+    {
+      "name": "Highway",
+      "uuid": "e8b6f9ca-2da2-4cf2-b6c2-e023d66ad0ba"
+    }
+  ],
+  "projectVersion": 30,
+  "lastOpenedScene": "/Assets/Scenes/Highway.rogueScene",
+  "tags": [
+    "Player"
+  ],
+  "inputConfig": {
+    "Move": {
+      "type": "Axes",
+      "Keyboard": [
+        "KeyW",
+        "KeyS",
+        "KeyA",
+        "KeyD"
+      ],
+      "Gamepad": {
+        "x": 0,
+        "y": 1
+      },
+      "Touch": {
+        "area": "view",
+        "normalize": [
+          10,
+          10
+        ],
+        "mult": [
+          0.2,
+          0.2
+        ]
+      }
+    },
+    "Look": {
+      "type": "Axes",
+      "Gamepad": {
+        "x": 2,
+        "y": 3,
+        "mult": [
+          5,
+          2
+        ]
+      },
+      "Mouse": [
+        0.5,
+        0.5
+      ],
+      "Touch": {
+        "area": "right",
+        "mult": [
+          2,
+          2
+        ]
+      }
+    },
+    "Jump": {
+      "type": "Button",
+      "Mouse": 1,
+      "Keyboard": "Space",
+      "Gamepad": 0,
+      "Touch": 1
+    },
+    "Fire": {
+      "type": "Button",
+      "Gamepad": 7,
+      "Touch": 0
+    },
+    "View.Select": {
+      "type": "Button",
+      "Mouse": 0,
+      "Touch": "Tap"
+    },
+    "ClickCube": {
+      "Mouse": 0,
+      "type": "Button"
+    }
+  }
+}
